@@ -1,0 +1,11 @@
+Package: Colorfy
+Title: Colorfy
+Description: Change color of the string 
+Version: 1.0
+Authors@R: person("Miranda", "Aliashvili", email = "miranda.aliashvili@gmail.com", role = c("aut", "cre", "cph"))
+License: MIT + file LICENSE
+Video: https://www.youtube.com/watch?v=P1tS0PpgJK4
+Imports: crayon
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
